@@ -1,4 +1,0 @@
-# Bank Management System
-Educational Java console banking simulation using SQLite and JDBC. Requires JDK 17+ and Maven.
-Open this folder in VS Code, open a terminal and run `mvn compile exec:java`.
-Create two accounts, log in, deposit simulated funds, transfer between accounts and check transaction history. The database is created automatically. Passwords are salted and hashed; console input is visible. Do not use real credentials or money. This is not production banking software.
